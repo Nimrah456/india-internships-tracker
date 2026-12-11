@@ -11,7 +11,7 @@ so listings are as fresh and accurate as the companies' own careers sites.
 ---
 
 <!-- INTERNSHIPS:START -->
-_Last updated: **10 Dec 2026, 19:04 UTC** · 0 open roles found_
+_Last updated: **11 Dec 2026, 20:19 UTC** · 0 open roles found_
 
 ### 💻 Tech Internships
 
